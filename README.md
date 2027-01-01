@@ -6,7 +6,7 @@
  <img alt="A GitHub banner depicting either a view of Smuggler's Notch, VT (in Dark Mode), the Washington, D.C. Metro (in Light Mode), or a ripple in the waters of Lake Canobie, NH (in other schemes)." src="https://drive.google.com/uc?export=view&id=1HZdAz_ddW5qKQ_vrn1IN2PoujKFoLl0L">
 </picture>
 
-### Hey! I'm Constantine (but you can call me Nino). I'm a rising sophomore at UMass Amherst, studying Electrical Engineering and Physics.
+### Hey! I'm Constantine (but you can call me Nino). I'm a junior at UMass Amherst, studying Electrical Engineering and Physics.
 
 Here's a short list of my interests:
 
@@ -28,6 +28,7 @@ Here's a short list of my interests:
 Some things I do or have done recently:
 
 - Commonwealth Honors College Member
+- Research at MITLL, with published work in the [IEEE HPEC 2026 Proceedings.](https://ieeexplore.ieee.org/document/11802162)
 - Research at UMass ([@ UMass Quantum Information Systems Lab](https://github.com/QisLabUMass))
 - BWSI UAS-SAR graduate ([@bwsiuassar](https://github.com/bwsiuassar))
 - Karate -- Nidan in Shaolin Kenpo
@@ -83,5 +84,4 @@ Some things I do or have done recently:
 <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/b/be/Adobe_Photoshop_CS6_icon.png" alt="photoshop" width="40" height="40"/> </a>
 <a href="https://www.clipstudio.net/en/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/en/6/66/Clip_Studio_Paint_app_logo.png" alt="clipstudiopaint" width="40" height="40"/> </a>
 <a href="https://www.aseprite.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Logo_Aseprite.svg/800px-Logo_Aseprite.svg.png" alt="aseprite" width="40" height="40"/> </a>
-<a href="https://github.com/CelestialCartographers/Loenn" target="_blank" rel="noreferrer"> <img src="https://drive.google.com/uc?export=view&id=1AjdR1n_lQ9SlfkvGbxdXcmNpKYWjzqLK" alt="loenn" width="40" height="40"/> </a>
 <a href="https://procreate.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/en/thumb/9/9b/Procreate_icon.png/250px-Procreate_icon.png" alt="Procreate" width="40" height="40"/> </a>
